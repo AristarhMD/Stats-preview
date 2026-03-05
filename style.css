@@ -1,0 +1,136 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --white: #fff;
+  --navy: #0a0c1c;
+  --blue: #1b1937;
+  --purle: #ab5cdb;
+  --purle-op: #ab5cdbb3;
+}
+
+body {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  width: 85%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.container-img {
+  width: 100%;
+  height: 15rem;
+  background: url(images/image-header-mobile.jpg), var(--purle-op);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  background-blend-mode: multiply;
+}
+
+.container-text {
+  background: var(--blue);
+  text-align: center;
+  padding: 1.5rem 2rem;
+}
+.text-description {
+  margin-bottom: 2.5rem;
+}
+.text-description h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 125%;
+  margin-bottom: 0.5rem;
+}
+
+.text-description span {
+  color: var(--purle);
+}
+.text-description p {
+  font-size: 0.937rem;
+  opacity: 75%;
+  line-height: 165%;
+}
+
+.container-stats {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.stat-evaluation {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.stat-type {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 200%;
+  text-transform: uppercase;
+  opacity: 60%;
+}
+
+@media only screen and (min-width: 35rem) {
+  .container-img {
+    height: 27.85rem;
+    background:
+      no-repeat center/cover url(images/image-header-desktop.jpg),
+      var(--purle-op);
+  }
+}
+
+@media only screen and (min-width: 48rem) {
+  .container {
+    max-width: 35.25rem;
+  }
+
+  .container-text {
+    text-align: left;
+    padding: 4rem 5rem;
+    max-width: 35.25rem;
+  }
+
+  .text-description {
+    margin-bottom: 4.5rem;
+  }
+
+  .text-description h1 {
+    font-size: 2.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .text-description p {
+    font-size: 1rem;
+  }
+
+  .container-stats {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 4rem;
+    padding-right: 3rem;
+  }
+}
+
+@media only screen and (min-width: 90rem) {
+  .container {
+    max-width: 70.5rem;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+}
